@@ -15,6 +15,8 @@ Placeholders in square brackets, like `[PROJECT_NAME]`, are meant to be replaced
 | [audit-to-linear-issues](en/audit-to-linear-issues.md) · [es](es/audit-to-linear-issues.md) | Auditing with skills and tracking the findings in a few grouped Linear issues | Claude Code + Linear |
 | [refine-story-draft-for-ink](en/refine-story-draft-for-ink.md) · [es](es/refine-story-draft-for-ink.md) | Polishing the draft of one period of a narrative game's story into scenes and dialogue ready for Ink | Claude (writing) |
 | [extract-translate-movie-subtitles](en/extract-translate-movie-subtitles.md) · [es](es/extract-translate-movie-subtitles.md) | Pulling the embedded English subtitles out of a folder of movies and saving the raw .en.srt plus a Spanish .es.srt | Claude Code (macOS + Homebrew) |
+| [restart-web-app-from-scratch](en/restart-web-app-from-scratch.md) · [es](es/restart-web-app-from-scratch.md) | Wiping a web app's Git history, recreating its GitHub repo cleanly and leaving a detailed improvement backlog in Linear | Claude Code + gh + Linear |
+| [restart-browser-extension-from-scratch](en/restart-browser-extension-from-scratch.md) · [es](es/restart-browser-extension-from-scratch.md) | Wiping a published browser extension's Git history, recreating its repo cleanly and leaving a detailed improvement backlog in Linear without breaking current users | Claude Code + gh + Linear |
 
 ## File format
 
